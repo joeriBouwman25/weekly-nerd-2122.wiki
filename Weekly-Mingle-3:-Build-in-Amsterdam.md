@@ -1,4 +1,4 @@
-# Weekly mingle bia
+# Weekly mingle Build in Amsterdam
 
 ## Werkwijze 
 
