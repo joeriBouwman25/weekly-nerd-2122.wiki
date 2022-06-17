@@ -1,5 +1,4 @@
-# Welcome to the weekly-nerd-2122 wiki!
-
+# Table of Content 
 
 ## Weekly Nerd
 
