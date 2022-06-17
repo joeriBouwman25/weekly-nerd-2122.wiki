@@ -1,4 +1,3 @@
-# Weekly Nerd 2: Alvoro Montoro
 
 ![weekly nerd 2](https://user-images.githubusercontent.com/49679168/174296768-ecceaa61-db8e-4dba-bcde-579e048227d4.png)
 
