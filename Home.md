@@ -23,7 +23,7 @@
 * Mingle 2: [Dept](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Mingle-2:-Dept)
 * Mingle 3: [Build In Amsterdam](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Mingle-3:-Build-in-Amsterdam)
 * <s>Mingle 4: De Voorhoede</s>
-* Mingle 4: [Caperock en Zig](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Mingle-4:-Caperock-en-Zig-(eigen-initiatief))
+* Mingle 4: [Caperock](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Mingle-4:-Caperock-(eigen-initiatief))
 
 
 
