@@ -90,11 +90,11 @@ The Imposter syndrome will continue to exist and it is therefore important that 
 ### Sources:
 
 https://www.verywellmind.com/imposter-syndrome-and-social-anxiety-disorder-4156469#:~:text=Impostor%20syndrome%20(IS)%20refers%20to,perfectionism%20and%20the%20social%20context.
- 
+
 https://health.clevelandclinic.org/a-psychologist-explains-how-to-deal-with-imposter-syndrome/
- 
+
 https://psycnet.apa.org/record/1979-26502-001
- 
+
 https://www.healthline.com/health/mental-health/imposter-syndrome
 
 ## TypeScript
