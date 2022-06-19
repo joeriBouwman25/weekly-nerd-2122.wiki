@@ -96,6 +96,80 @@ https://health.clevelandclinic.org/a-psychologist-explains-how-to-deal-with-impo
 https://psycnet.apa.org/record/1979-26502-001
  
 https://www.healthline.com/health/mental-health/imposter-syndrome
+
+## TypeScript
+
+During one of the Weekly mingles we had a workshop about TypeScript. We received this course at the digital agency Label A. Timothy and Gavin (both working at Label A and both followed the minor web development) gave this course. In the course they explained about the use of typescript and what its advantages are:
+
+- You will immediately see errors in your editor, you can solve them before you put the code live.
+
+- It's Static and flexibly typed
+
+- You get fewer runtime errors
+
+This in turn results in fewer bugs and faster coding.
+Typescript is used by almost every digital agency to achieve consistency and bug prevention on a large scale.
+ 
+I had never worked with typescript before and I therefore wondered: _"You can also work with a linter instead so why use TypeScript?"_
+
+I was wrong, you often use a linter when saving your code or when there is already code. Typescript immediately “punishes” you when an error is made so that you can solve this immediately.  Linters also strongly depends on how you configure them whether it detects the correct errors.
+
+So TypeScript is actually a strict version of JavaScript. The code style is object oriented. With Typescript you write in advance what objects and functions will look like, when you want to use this object or function it only accepts the values you described earlier. If this is not correct, you will immediately receive the error back.
+ 
+How Does TypeScript work?
+Typescript is installed as an NPM package after which you write your code in a ```“.ts”``` file instead of a ```“.js”``` file. Unfortunately, this ```.ts``` file (.typeScript) cannot be read by browsers and must be converted to javaScript before the code is sent to the browser.
+ 
+As described above, you first indicate in type script how objects and functions are constructed. This seems like more work, but because you can reuse many objects and functions, this is in practice a lot less work. 
+You describe objects and functions as follows:
+
+```js 
+  // Function that returns a string
+  let a: () => string;
+ 
+  // Function that takes a string parameter, and returns a string
+  let b: (parameter: string) => string;
+ 
+  // Function without parameters that returns nothing (void)
+  let c: () => void;
+ 
+  // Function that takes a person parameter (object with id: string and name: string), and returns nothing
+  let d: (person:{id:string, name:string}) => void
+```
+
+When a variable deviates from the specified data type, Typescript will give an error. When you have defined an object you can, export it and paste it into other objects or functions as done below:
+
+```js
+export type Employee = {
+  name: string,
+  age: number,
+  city: string,
+  interests: string[],
+};
+ 
+export type Company = {
+  name: string,
+  address: string,
+  postal_code: string,
+  city: string,
+  employee_amount: number,
+  employees: Employee[],
+};
+```
+
+So you see that object employee is put in the Company object, so you can nest and reuse Typescript objects. The big advantage of this is that the chance of errors is considerably reduced.
+
+The course at Label A convinced me of Typescript, even though I was critical of it at first, so I have delved more deeply into Typescript since the course and now use it myself to make fewer mistakes.
+
+### Sources
+
+https://www.mariokandut.com/what-is-linting-and-how-can-it-help-you/
+
+https://www.typescriptlang.org/
+
+https://www.npmjs.com/package/typescript
+
+https://www.w3schools.com/typescript/typescript_intro.php
+
  
 
 
