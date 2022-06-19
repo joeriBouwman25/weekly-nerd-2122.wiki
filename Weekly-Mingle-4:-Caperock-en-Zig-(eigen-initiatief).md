@@ -13,17 +13,8 @@ Momenteel werken er nu tien mensen aan de brandguide.
 
 Elke week hebben ze een stand up van een uur om te zien hoe het project er voor staat en wat er voor deze week moet gebeuren.
 
-## Zig
 
-Zig is een development bedrijf in Huizen, het bedrijf is er op gericht om software voor woningbouw corporaties te leveren. Bij Zig had ik een gesprek met Saskia Kronenburg, Corporate recruiter en met Chris Wiessenekker, senior developer. Saskia heeft me rond geleid door het bedrijf, op het kantoor in Huizen werken ongeveer 100 mensen, naast Huizen hebben ze ook nog een kantoor in Amersfoort en Amsterdam. 
+het Bedrijf vond ik erg interessant, bij Caperock zag ik voor het eerst een startup binnen een bedrijf. Dit was nieuw voor mij een bedrijf dat al jaren vaste klanten heeft toch van binnenuit aan iets compleet nieuws begint.
 
-Zig levert dus software voor woningbouw corporaties, ze zijn dan ook de concurrent van woningnet.nl. Voor zowel huurders als verhuurders levert Zig software.
-
-Chris vertelde mij dat hij veel met PhP, Java en Javascript werkt en hij vooral werkt aan losse projecten aan elkaar te lussen. Zo zorgt hij dat de frontend en backend goed samenwerken, en de losse componenten binnen Zig een groter geheel vormen. Aan de frontend gebruiken ze het framework React.
-
-Beide bedrijven vond ik erg interessant, bij Caperock zag ik voor het eerst een startup binnen een bedrijf. Dit was nieuw voor mij een bedrijf dat al jaren vaste klanten heeft toch van binnenuit aan iets compleet nieuws begint.
-
-Zig vond ik interessant omdat ze niet alleen websites maken, maar ook software die bijvoorbeeld data van klanten managed. Dit was een andere kijk op een development bedrijf dan de agency's die we vanuit de minor hebben bezocht
-
-Allom twee leerzame en interessante ervaringen!
+Allom een leerzame en interessante ervaring!
 
