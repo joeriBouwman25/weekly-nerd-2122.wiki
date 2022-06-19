@@ -1,5 +1,11 @@
 # Table of Content 
 
+## Articles
+
+* Article 1: [Whitespace: Tabs V.S. Spaces](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#article-1-whitespace-tabs-vs-spaces)
+* Article 2: [What if i'm not good enough?](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#article-2-what-if-im-not-good-enough)
+* Article 3: [TypeScript](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#typescript)
+
 ## Weekly Nerd
 
 * Nerd 1: [Cyd Stumpel](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Nerd-1:-Cyd-Stumpel)
@@ -20,11 +26,7 @@
 * Mingle 4: [Caperock en Zig](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Weekly-Mingle-4:-Caperock-en-Zig-(eigen-initiatief))
 
 
-## Articles
 
-* Article 1: [Whitespace: Tabs V.S. Spaces](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#article-1-whitespace-tabs-vs-spaces)
-* Article 2: [What if i'm not good enough?](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#article-2-what-if-im-not-good-enough)
-* Article 3: [TypeScript](https://github.com/joeriBouwman25/weekly-nerd-2122/wiki/Articles#typescript)
 
 
 
